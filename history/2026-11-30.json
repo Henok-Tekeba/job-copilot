@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-30",
+  "totals": {
+    "jobs": 4000,
+    "software": 3105
+  },
+  "byOpportunity": {
+    "internship": {
+      "total": 1894,
+      "open": 1838
+    },
+    "contract": {
+      "total": 132,
+      "open": 97
+    },
+    "junior": {
+      "total": 48,
+      "open": 35
+    },
+    "program": {
+      "total": 0,
+      "open": 0
+    },
+    "fulltime": {
+      "total": 1926,
+      "open": 1168
+    }
+  },
+  "bySource": {
+    "ashby": {
+      "total": 537,
+      "open": 378
+    },
+    "greenhouse": {
+      "total": 675,
+      "open": 307
+    },
+    "hackernews": {
+      "total": 215,
+      "open": 142
+    },
+    "jobicy": {
+      "total": 194,
+      "open": 194
+    },
+    "lever": {
+      "total": 27,
+      "open": 25
+    },
+    "remoteok": {
+      "total": 489,
+      "open": 268
+    },
+    "remotive": {
+      "total": 23,
+      "open": 17
+    },
+    "simplify": {
+      "total": 1840,
+      "open": 1807
+    }
+  },
+  "topMissingSkills": [
+    {
+      "skill": "Spring Boot",
+      "count": 131
+    },
+    {
+      "skill": "Java",
+      "count": 19
+    },
+    {
+      "skill": "REST API",
+      "count": 13
+    },
+    {
+      "skill": "AWS",
+      "count": 13
+    },
+    {
+      "skill": "Git",
+      "count": 11
+    },
+    {
+      "skill": "C++",
+      "count": 11
+    },
+    {
+      "skill": "Linux",
+      "count": 10
+    },
+    {
+      "skill": "Swift",
+      "count": 10
+    },
+    {
+      "skill": "GCP",
+      "count": 9
+    },
+    {
+      "skill": "Azure",
+      "count": 9
+    },
+    {
+      "skill": "Kotlin",
+      "count": 9
+    },
+    {
+      "skill": "Ruby on Rails",
+      "count": 7
+    },
+    {
+      "skill": "Golang",
+      "count": 6
+    },
+    {
+      "skill": "C#",
+      "count": 6
+    },
+    {
+      "skill": "Docker",
+      "count": 5
+    },
+    {
+      "skill": "Kubernetes",
+      "count": 5
+    },
+    {
+      "skill": "Slack",
+      "count": 5
+    },
+    {
+      "skill": "CI/CD",
+      "count": 5
+    },
+    {
+      "skill": "Terraform",
+      "count": 5
+    },
+    {
+      "skill": "Agile",
+      "count": 4
+    },
+    {
+      "skill": "Ruby",
+      "count": 4
+    },
+    {
+      "skill": "Rust",
+      "count": 4
+    },
+    {
+      "skill": "HTML",
+      "count": 3
+    },
+    {
+      "skill": "Apache",
+      "count": 3
+    },
+    {
+      "skill": "PyTorch",
+      "count": 3
+    }
+  ],
+  "newJobsToday": 2092
+}
