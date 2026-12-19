@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-17",
+  "totals": {
+    "jobs": 4000,
+    "software": 2788
+  },
+  "byOpportunity": {
+    "internship": {
+      "total": 1635,
+      "open": 1590
+    },
+    "contract": {
+      "total": 143,
+      "open": 106
+    },
+    "junior": {
+      "total": 56,
+      "open": 42
+    },
+    "program": {
+      "total": 0,
+      "open": 0
+    },
+    "fulltime": {
+      "total": 2166,
+      "open": 1361
+    }
+  },
+  "bySource": {
+    "ashby": {
+      "total": 447,
+      "open": 346
+    },
+    "greenhouse": {
+      "total": 558,
+      "open": 284
+    },
+    "hackernews": {
+      "total": 212,
+      "open": 139
+    },
+    "jobicy": {
+      "total": 211,
+      "open": 211
+    },
+    "lever": {
+      "total": 24,
+      "open": 23
+    },
+    "remoteok": {
+      "total": 926,
+      "open": 517
+    },
+    "remotive": {
+      "total": 20,
+      "open": 16
+    },
+    "simplify": {
+      "total": 1602,
+      "open": 1563
+    }
+  },
+  "topMissingSkills": [
+    {
+      "skill": "Spring Boot",
+      "count": 59
+    },
+    {
+      "skill": "Java",
+      "count": 17
+    },
+    {
+      "skill": "REST API",
+      "count": 14
+    },
+    {
+      "skill": "Linux",
+      "count": 13
+    },
+    {
+      "skill": "AWS",
+      "count": 13
+    },
+    {
+      "skill": "Git",
+      "count": 12
+    },
+    {
+      "skill": "Azure",
+      "count": 8
+    },
+    {
+      "skill": "Docker",
+      "count": 7
+    },
+    {
+      "skill": "GCP",
+      "count": 7
+    },
+    {
+      "skill": "Kubernetes",
+      "count": 6
+    },
+    {
+      "skill": "CI/CD",
+      "count": 6
+    },
+    {
+      "skill": "Agile",
+      "count": 5
+    },
+    {
+      "skill": "Swift",
+      "count": 5
+    },
+    {
+      "skill": "Terraform",
+      "count": 5
+    },
+    {
+      "skill": "Slack",
+      "count": 5
+    },
+    {
+      "skill": "Golang",
+      "count": 4
+    },
+    {
+      "skill": "C++",
+      "count": 4
+    },
+    {
+      "skill": "Kotlin",
+      "count": 4
+    },
+    {
+      "skill": "Jira",
+      "count": 4
+    },
+    {
+      "skill": "PostgreSQL",
+      "count": 3
+    },
+    {
+      "skill": "Kafka",
+      "count": 3
+    },
+    {
+      "skill": "CSS",
+      "count": 3
+    },
+    {
+      "skill": "Playwright",
+      "count": 3
+    },
+    {
+      "skill": "Apache",
+      "count": 3
+    },
+    {
+      "skill": "Rust",
+      "count": 3
+    }
+  ],
+  "newJobsToday": 1847
+}
